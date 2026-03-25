@@ -1,0 +1,10 @@
+id: find-product-price
+name: "Find Product Price"
+description: "Find the current price of the MacBook Air M4 on Apple's website"
+start_url: "https://www.apple.com"
+time_limit: 90
+success_criteria:
+  type: extraction
+  fields: ["price", "product_name"]
+difficulty: easy
+tags: ["shopping", "extraction"]

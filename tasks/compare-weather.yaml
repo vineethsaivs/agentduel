@@ -1,0 +1,10 @@
+id: compare-weather
+name: "Compare Weather"
+description: "Find and compare today's weather in Tokyo and New York using a weather website"
+start_url: "https://www.google.com"
+time_limit: 120
+success_criteria:
+  type: extraction
+  fields: ["tokyo_temp", "ny_temp"]
+difficulty: medium
+tags: ["weather", "comparison", "search"]

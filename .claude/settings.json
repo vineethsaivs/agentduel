@@ -1,0 +1,33 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Write(backend/**)",
+      "Write(frontend/**)",
+      "Write(cli/**)",
+      "Write(tests/**)",
+      "Write(tasks/**)",
+      "Write(CLAUDE.md)",
+      "Write(.claude/**)",
+      "Bash(pip install*)",
+      "Bash(pip list*)",
+      "Bash(npm *)",
+      "Bash(npx *)",
+      "Bash(pytest*)",
+      "Bash(python*)",
+      "Bash(uvicorn*)",
+      "Bash(playwright*)",
+      "Bash(mypy*)",
+      "Bash(ruff*)",
+      "Bash(cat *)",
+      "Bash(ls *)",
+      "Bash(cd *)",
+      "Bash(find *)",
+      "Bash(git *)",
+      "Bash(head *)",
+      "Bash(tail *)",
+      "Bash(wc *)",
+      "Bash(grep *)"
+    ]
+  }
+}
