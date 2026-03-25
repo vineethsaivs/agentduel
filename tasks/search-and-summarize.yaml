@@ -1,0 +1,10 @@
+id: search-and-summarize
+name: "Search and Summarize AI News"
+description: "Search Google for the latest AI news headlines and extract a summary of the top 3 results"
+start_url: "https://www.google.com"
+time_limit: 180
+success_criteria:
+  type: extraction
+  fields: ["headline_1", "headline_2", "headline_3", "summary"]
+difficulty: hard
+tags: ["search", "extraction", "news", "ai"]

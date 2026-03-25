@@ -1,0 +1,10 @@
+id: find-wikipedia-fact
+name: "Find Wikipedia Fact"
+description: "Find the population of Tokyo from its Wikipedia page"
+start_url: "https://en.wikipedia.org/wiki/Tokyo"
+time_limit: 60
+success_criteria:
+  type: extraction
+  fields: ["population", "source_url"]
+difficulty: easy
+tags: ["wikipedia", "extraction", "facts"]

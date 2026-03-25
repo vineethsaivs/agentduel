@@ -1,0 +1,10 @@
+id: fill-contact-form
+name: "Fill Contact Form"
+description: "Navigate to a test web form and fill out all fields including text input, dropdown, and checkbox"
+start_url: "https://www.selenium.dev/selenium/web/web-form.html"
+time_limit: 90
+success_criteria:
+  type: form_fill
+  fields: ["text_input", "password", "textarea", "dropdown", "checkbox"]
+difficulty: medium
+tags: ["form", "interaction", "testing"]

@@ -100,3 +100,22 @@ class EloRating(BaseModel):
 class WSMessage(BaseModel):
     type: str
     data: dict[str, Any] = Field(default_factory=dict)
+
+
+class TaskResult(BaseModel):
+    success: bool
+    extracted_data: dict[str, Any] = Field(default_factory=dict)
+    completion_time: float
+    steps_taken: int
+    error: str | None = None
+
+
+class DuelSummary(BaseModel):
+    duel_id: str
+    task_name: str
+    agent1_name: str
+    agent2_name: str
+    outcome: DuelOutcome
+    agent1_time: float
+    agent2_time: float
+    timestamp: datetime = Field(default_factory=datetime.utcnow)
