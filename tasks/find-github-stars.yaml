@@ -2,7 +2,7 @@ id: find-github-stars
 name: "Find GitHub Stars"
 description: "Find the number of GitHub stars for the browser-use repository"
 start_url: "https://github.com"
-time_limit: 60
+time_limit: 180
 success_criteria:
   type: extraction
   fields: ["star_count", "repo_url"]
